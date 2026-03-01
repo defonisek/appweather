@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите город:"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/radioMoscow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Москва"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/radioSpb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Санкт-Петербург"/>
+
+        <RadioButton
+            android:id="@+id/radioNovosibirsk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Новосибирск"/>
+
+        <RadioButton
+            android:id="@+id/radioEkaterinburg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Екатеринбург"/>
+
+        <RadioButton
+            android:id="@+id/radioKazan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Казань"/>
+
+        <RadioButton
+            android:id="@+id/radioVladivostok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Владивосток"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Период:"
+        android:layout_marginTop="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupPeriod"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/radioToday"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сегодня"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/radioTomorrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Завтра"/>
+
+        <RadioButton
+            android:id="@+id/radio3Days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="На 3 дня"/>
+
+        <RadioButton
+            android:id="@+id/radio10Days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="На 10 дней"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonLaunch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Запустить"
+        android:layout_marginTop="24dp"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
